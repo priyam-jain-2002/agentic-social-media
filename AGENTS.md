@@ -7,7 +7,7 @@ For 'topics this week', 'what should I post', or recurring research, first read 
 
 ## Mandatory invocation flow
 1. Read [PLAYBOOK.md](PLAYBOOK.md), [skills/idea-intake/SKILL.md](skills/idea-intake/SKILL.md), [skills/research/SKILL.md](skills/research/SKILL.md), [skills/editorial-gates/SKILL.md](skills/editorial-gates/SKILL.md), [skills/discoverability/SKILL.md](skills/discoverability/SKILL.md), [skills/packaging/SKILL.md](skills/packaging/SKILL.md), and [skills/voice/SKILL.md](skills/voice/SKILL.md).
-2. If a news/topic prompt, run the weekly signal gates S1–S8; if firsthand notes, extract a privacy-safe insight card. Then build one canonical `idea-brief` using [templates/idea-brief.md](templates/idea-brief.md). The source can be a project, observation, news item, market thesis, customer interaction or analogy.
+2. If a news/topic prompt, scan broadly across technology and run the weekly signal gates S1–S8; if firsthand notes, extract a privacy-safe insight card. For topical subjects, use conversation evidence when accessible and test proposed cross-domain connections for a real mechanism, practical value and failure conditions. Then build one canonical `idea-brief` using [templates/idea-brief.md](templates/idea-brief.md). The source can be a project, observation, news item, market thesis, customer interaction or analogy.
 3. Challenge the premise and verify facts. Label statements `observed`, `supported`, `inferred`, or `hypothesis`; unresolved material claims block publication.
 4. Evaluate each channel independently: LinkedIn (primary), X (secondary), blog (tertiary). For each: `PUBLISH / ADAPT / SKIP` with rationale. Read the respective skills.
 5. Draft only approved channels; do not force three publications. Platform-native drafts should have different thesis emphasis, entry point, depth and CTA. Never simply trim or split the same copy.
@@ -21,7 +21,7 @@ For 'topics this week', 'what should I post', or recurring research, first read 
 - No confidential employer or customer information, proprietary architecture, private code, private client names or sensitive employment signals without clearance.
 - No invented personal experience. Ask for evidence or explicitly limit the claim.
 - No AI-slop: filler preambles, faux epiphanies, rhythmic one-liners, inspirational platitudes, exaggerated certainty, forced questions.
-- No need to publish if the central insight is generic or has no worthwhile reader payoff.
+- No need to publish if the central insight is generic or has no worthwhile reader payoff. A viral topic is not automatically relevant; a cross-domain analogy without a technical/economic mechanism is not original evidence.
 - **Never write generated drafts, candidate radars, post copies, personal notes or analytics to this public repo**, even on temporary branches or PRs. Only reusable framework source, templates, instructions and reference methodology belong here. See [SECURITY.md](SECURITY.md).
 - If a tool or third-party skill is unavailable, fall back to this repository's Markdown skills; do not claim it was used.
 
