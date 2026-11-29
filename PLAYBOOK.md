@@ -3,7 +3,7 @@
 ## Identity and audience
 Identity: a production-oriented AI/product engineer and founder-operator. Show technical depth, product judgment, user understanding, commercial awareness and honest trade-offs. Never imply active job hunting or disclose employer-sensitive work. Personal subjects are context, not obligatory content.
 
-Primary readers: engineers building AI/products, tech leads, founders/operators, and product-minded builders. Secondary: infrastructure and developer-tool creators, early-stage business leaders. An idea must identify its **one primary reader**.
+Potential readers span software and hardware practitioners, researchers, operators, founders, businesses, technical leaders and curious professionals adopting technology. Each idea must still identify **one primary reader** and a concrete benefit; broad topic coverage is not an excuse for vague writing.
 
 ## Content taxonomy (multiple tags allowed)
 - `BUILD`: shipped systems, demos, experiments, failures with useful new insight.
@@ -12,7 +12,7 @@ Primary readers: engineers building AI/products, tech leads, founders/operators,
 - `FOUNDER`: validated market insight, incentives, procurement, sales and operating economics.
 - `MARKET-THESIS`: sourced market or technical-commercial maturity hypothesis; explicitly tentative.
 - `OPEN-SOURCE`: real collaboration, constraints, learnings, contribution evidence.
-- `CROSS-DISCIPLINE`: analogy that genuinely explains a technical or business problem, not decorative metaphor.
+- `CROSS-DISCIPLINE`: evidenced shared mechanism or testable connection across fields; a decorative analogy alone does not qualify.
 - `REFERENCE`: timely facts, comparisons, resources; must contain authorial added value.
 
 Evidence ladder (highest to lowest): firsthand artifact + reproducible result; measurements + method; firsthand account; primary documentation; attributed reporting; inference; speculation. Use the highest available rung and don't present lower rungs as proven facts.
@@ -21,7 +21,10 @@ Evidence ladder (highest to lowest): firsthand artifact + reproducible result; m
 
 There are two independent feeders: [weekly topic radar](skills/topic-radar/SKILL.md) governed by [sources/RADAR.md](sources/RADAR.md), and [firsthand insight extraction](skills/insight-extraction/SKILL.md). Both go through an evidence/privacy/novelty gate before reaching the platform router. See [WORKFLOW.md](WORKFLOW.md) for the suggested weekly schedule, the [weekly radar template](templates/weekly-topic-radar.md), the [insight card](templates/insight-card.md). See [integrations/README.md](integrations/README.md) for optional source access and the privacy boundary.
 
-The radar scouts **problems and potential original experiments**, not generic headlines. A no-post week is acceptable; a research-only item must never be silently promoted to publish-ready.
+The radar scouts **consequential technology changes, overlooked connections, practical uses and potential original experiments** across sectors, not generic headlines. A no-post week is acceptable; a research-only item must never be silently promoted to publish-ready.
+
+## Conversation intelligence
+Before writing topical posts, optionally examine [conversation intelligence](skills/agentic-social-media/references/conversation-intelligence.md): who is already discussing the issue, whether attention is supported by actual public evidence, and where the author's distinct contribution fits. A reply, quote or no post may be better than a generic standalone announcement. Never confuse engagement metrics with factual proof or promise ranking outcomes.
 
 ## Canonical idea -> three independent editorial decisions
 Idea record holds: observation, audience, claim, tension, novelty relative to prior posts, practical payoff, proof, counterargument, source URLs, restrictions and publish window.

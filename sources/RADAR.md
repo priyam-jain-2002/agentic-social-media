@@ -12,6 +12,21 @@ Sources below are **monitoring inputs**, not automatic endorsements. Website fee
 | Commerce / B2B product | [Shopify developer changelog](https://shopify.dev/changelog), [Wix developers](https://dev.wix.com/docs), [Google Search Central](https://developers.google.com/search/blog) | headless commerce, product discovery, procurement UX, agent-search answerability, practical SEO |
 | Security / standards | [CISA advisories](https://www.cisa.gov/news-events/alerts), [IETF RFCs](https://www.rfc-editor.org/), [OWASP](https://owasp.org/) | actionable deployment and agent security implications |
 
+## Additional technology sectors — rotate by consequence, not a quota
+| Sector | First-party starting points | Questions |
+| --- | --- | --- |
+| Hardware / semiconductors / networking | [IEEE Spectrum](https://spectrum.ieee.org/), chip makers' technical release notes, [IETF](https://www.ietf.org/) | integration, interoperability, performance baselines, supply constraints |
+| Energy / climate / industrial infrastructure | [IEA](https://www.iea.org/), [NREL](https://www.nrel.gov/), [NIST](https://www.nist.gov/) | cost curves, operational maturity, sensing, reliability, field conditions |
+| Robotics / manufacturing / automation | [NIST manufacturing](https://www.nist.gov/manufacturing), manufacturer manuals and verifiable deployments | safety, integration cost, human-in-the-loop workflows |
+| Space / earth observation / science | [NASA](https://www.nasa.gov/), [ESA](https://www.esa.int/), [ISRO](https://www.isro.gov.in/) | emerging capabilities, terrestrial transfer, extreme-environment constraints |
+| Health / accessibility / public-interest technology | [WHO](https://www.who.int/), [NIH](https://www.nih.gov/), standards bodies | evidence quality, privacy, safety, practical adoption |
+| Cross-sector technology | original research, specifications, government data and independent replications | overlooked connections and plausible secondary effects |
+
+Source lists are starting points, not endorsements or mandatory weekly quotas. Use relevant primary documents and dated verification for the exact development.
+
+## Audience and active-conversation scan
+When authorized access exists, inspect current discussions in relevant technology communities across LinkedIn, X, Hacker News, Reddit, industry forums, research and open-source channels. Record source, publication date, audience question, objections, and visible activity; compare multiple independent discussions when calling something a trend. Relevance and substantive original contribution matter more than riding an unrelated viral topic. If social discovery is unavailable, label momentum unknown and continue evidence-based research rather than fabricate it.
+
 ## Tier 2 — corroboration and real problems
 - [arXiv recent CS](https://arxiv.org/list/cs/recent) and cited peer-reviewed work (evaluate methodology, date, benchmarks and bias).
 - [Hacker News](https://news.ycombinator.com/) and relevant [Reddit](https://www.reddit.com/) discussions for **user pain, criticism and counterexamples**, not factual confirmation.
@@ -21,13 +36,8 @@ Sources below are **monitoring inputs**, not automatic endorsements. Website fee
 ## Tier 3 — weak signals only
 Viral tweets, startup hype, unsourced charts, rumor accounts, promotional newsletters and press releases without technical detail. They can prompt investigation but cannot stand as final evidence.
 
-## Topic coverage weights (editorial starting point, not algorithm)
-- 35% production AI systems: evals, tracing, tool calling, retries, infrastructure, models.
-- 25% developer productivity: agents, context/skill portability, open-source practices, CI.
-- 20% product/UX/full-stack: custom frontends, managed backends, answerability, distribution.
-- 15% business/commercial engineering: B2B workflow, economics and usable market gaps.
-- 5% frontier exploration: GPU portability, space/ocean extreme reliability **only if proof and relevance clear**.
-These are **scanning-effort targets**, not quotas for public posts. Adjust after 6–8 weeks of observed qualified audience engagement.
+## Topic coverage policy
+No fixed allocation to AI, software or any other sector. Scan broadly for consequential changes, then rank candidates by reader relevance, original cross-field insight, evidence quality, practical application, and credible timeliness. Prioritize real mechanisms and overlooked constraints. A strong evergreen implementation insight can outrank a trend; a topical signal can be worth exploring without being worth posting. Track coverage over time to detect unintentional topical monoculture, not to force equal representation.
 
 ## Source verification rubric
 Record exact URL, publication date, underlying event date, and whether the writer has a direct role or commercial incentive. Seek original technical detail. For 'X is 10x faster', preserve baseline, workload, metric definition and version; do not claim universal performance. For market access or export controls, distinguish proposal, law, enforcement, selected products and geography.

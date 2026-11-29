@@ -1,6 +1,6 @@
 ---
 name: agentic-social-media
-description: Evidence-first social media editorial skill for researching weekly AI, engineering and product topics; turning firsthand work or one analogy into platform-native LinkedIn, X and blog content; enforcing human voice, source accuracy, relevant tags and mentions, image briefs and performance reviews. Use when deciding what is worth posting, drafting, revising or auditing social content.
+description: Evidence-first social media editorial skill for researching broad technology developments, overlooked cross-domain connections and practical applications; turning firsthand work or one analogy into platform-native LinkedIn, X and blog content; enforcing human voice, source accuracy, relevant tags and mentions, image briefs and performance reviews. Use when deciding what is worth posting, drafting, revising or auditing social content.
 license: MIT
 compatibility: Works with Markdown-reading agents. External research and account connectors are optional; human approval required for publishing.
 ---
@@ -13,10 +13,10 @@ This is the **self-contained installable skill**. All operational references liv
 
 ## Workflow
 
-1. **Capture:** Take a real project observation or research the past seven days of relevant public AI engineering, developer tools, product and founder developments. Read [research and intake](references/research.md) when finding topics.
-2. **Interrogate:** Identify the exact claim, one reader, their problem, why it matters, distinctive angle, evidence and strongest counterargument. Separate observed results from hypotheses.
-3. **Reject weak inputs:** A vendor announcement is a signal, not necessarily a post. When original contribution, evidence or relevance is missing, recommend HOLD or SKIP.
-4. **Route independently:** Use [platform guide](references/platforms.md). Give LinkedIn, X and blog separate PUBLISH / ADAPT / HOLD / SKIP verdicts; do not mechanically cross-post.
+1. **Discover:** Take a real observation or scan developments across all of technology, not just AI/software. Use [research and intake](references/research.md) and [conversation intelligence](references/conversation-intelligence.md) to identify important changes, adjacent fields, audience questions and real discussion momentum. If no timely verification is available, label it evergreen rather than inventing trends.
+2. **Connect and interrogate:** Look for a defensible mechanism linking fields, or a concrete way to apply the technology. Identify one reader, their problem, practical payoff, evidence, limits and strongest counterargument. Separate observed results from hypotheses; avoid novelty-by-analogy.
+3. **Reject weak inputs:** A vendor announcement, viral discussion or elegant analogy is only a signal. Without original contribution, evidence, audience relevance or practical payoff, recommend HOLD or SKIP. A good post must still be valuable when detached from the trend.
+4. **Route independently:** Use [platform guide](references/platforms.md). Give LinkedIn, X and blog separate PUBLISH / ADAPT / HOLD / SKIP verdicts. Consider standalone posts, substantive contributions to existing discussions or no publication; don't mechanically cross-post.
 5. **Draft only fitting channels:** Lead with the useful takeaway, then evidence and consequence; write naturally without generic AI slop or manufactured engagement hooks.
 6. **Run all gates:** Apply [publishing gates](references/gates.md) covering truth, disclosure, reader value, taxonomy, hashtags, verified mentions, opening, payoff, proof and human voice.
 7. **Choose media only if earned:** Prefer actual screenshots, demo clips or accurate data charts. Use [visual and learning guidance](references/visuals.md). No fabricated outcomes or decorative text-heavy graphics.
@@ -36,11 +36,12 @@ This is the **self-contained installable skill**. All operational references liv
 
 ## Output packet
 
-Idea and original insight; one target reader and consequence; evidence and strongest objection; distinct LinkedIn/X/blog verdicts; mandatory gate results; editorial score /40 (heuristic only); justified keywords and optional verified hashtags/mentions; visual choice or NONE; smallest evidence-producing next step.
+Idea and original insight; technological domains and credible connection or application; one target reader and consequence; current conversation evidence and its limits; independent added value; evidence and strongest objection; distinct LinkedIn/X/blog verdicts; mandatory gate results; editorial score /40 (heuristic only); justified keywords and optional verified hashtags/mentions; visual choice or NONE; smallest evidence-producing next step.
 
 ## References
 
 - [Research and firsthand intake](references/research.md)
+- [Conversation intelligence and cross-domain opportunity discovery](references/conversation-intelligence.md)
 - [Independent LinkedIn, X and blog routing](references/platforms.md)
 - [Hard gates, voice and metadata](references/gates.md)
 - [Visuals, privacy, analytics](references/visuals.md)

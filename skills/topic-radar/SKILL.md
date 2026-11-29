@@ -12,14 +12,14 @@
 5. Find one **independent angle**: (a) testable engineering implication, (b) concrete design trade-off, (c) verified product/user impact, (d) open technical question with a research plan. Do **not** copy the vendor announcement.
 6. Deduplicate against previous 30 days' topic queue and prior 90 days of published thesis. A repeated subject needs **new data, new test or a different reader question**. Similar breaking news does not equal a fresh post.
 7. Apply signal gates and score below, then route promising ideas into the existing idea-intake -> research -> editorial flow. A topic signal is not a publish-ready draft.
-8. Output **3–5 ranked cards** if available; fewer or zero is legitimate. Present one recommendation, one counterargument and one suggested 20–90 minute validation experiment per candidate.
+8. Output **3–5 ranked cards** if available; fewer or zero is legitimate. Across the scan, explicitly consider non-AI technology and overlooked cross-domain applications; do not fabricate a connection when no mechanism exists. Present one recommendation, one counterargument and one suggested 20–90 minute validation experiment per candidate.
 9. Independently decide LinkedIn / X / blog: PUBLISH / ADAPT / HOLD / SKIP. **PUBLISH** means topic fit only; actual publication still needs all quality, fact and approval gates. No automatic posting.
 10. For each shortlisted candidate, name a possible real graphic or say NONE. No abstract visual without a job.
 
 ## Signal gates (hard)
 - S1 **Verifiable and current**: exact link + checked primary source and date, or correctly labeled evergreen; second independent source for contested developments.
 - S2 **Reader pain**: one concrete reader and consequence; not a vendor press release paraphrase.
-- S3 **Original addition**: firsthand proof, reproducible mini-test, expert comparison, or a genuinely new and defensible argument. Without this, HOLD, not PUBLISH.
+- S3 **Original addition**: firsthand proof, reproducible mini-test, expert comparison, or a genuinely new and defensible cross-domain mechanism or useful argument. A clever analogy alone fails. Without this, HOLD, not PUBLISH.
 - S4 **Technical/commercial substance**: actual mechanism, economic trade-off or implementation consequence. Reject hype-only commentary.
 - S5 **Relevance/novelty**: in an approved identity pillar; not near-duplicate without new evidence.
 - S6 **Safety**: no nonpublic employer/client details, unattributed sources, third-party content copied or misrepresented.
@@ -36,8 +36,8 @@ R reader relevance; P specificity of real problem; O distinctive original angle;
 
 ## Editorial selection policy
 - Target **3–5 useful candidates**, not a minimum number of posts. Usually at most 1–2 LinkedIn drafts/week pending proof, 0–3 X ideas, blog only if durable research is worth the effort.
-- Protect identity balance: primarily actual AI engineering/developer tools/product systems; occasionally commercial operations and frontier tech when directly defensible.
-- Prefer one meaningful first-hand insight + one sourced timely engineering angle over five superficial trends.
+- Protect identity breadth: technology broadly, from software to hardware, energy, science, robotics, commerce and industrial systems. AI is a domain, not a quota. Look for defensible connections and practical leverage without forcing one.
+- Prefer one meaningful firsthand or practical insight plus one sourced technology development with a defensible application over five superficial trends. Use current conversation evidence when available; label unknown momentum.
 - The radar must not claim having accessed private work/repos, mailing lists or unpublished product details without actually reading them.
 
 ## Response format

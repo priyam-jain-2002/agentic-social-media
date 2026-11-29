@@ -24,5 +24,16 @@ Blog: HOLD until reproducible experiment and meaningful trade-offs.
 Sample opening: "Retries are cheap for a read. For payment or order side effects, they need explicit idempotency."
 Tags: none, unless actual collaborators should be credited.
 
+## Example C: cross-domain technology connection (fictional)
+Input: A new sensor technology is discussed in agricultural monitoring. An editor proposes it for industrial equipment maintenance.
+Reader: operations engineers deciding whether to pilot condition monitoring.
+Hypothesis: environmental durability and power constraints might transfer, but the useful signals, reliability requirements and business case differ.
+Evidence needed: independently verified sensor specification, conditions for each setting, operating costs, and a small validation study. Social enthusiasm is not evidence of suitability.
+LinkedIn: ADAPT into a decision framework after primary-source research; not a claimed success story.
+X: HOLD until there is a concrete, testable implication or result; do not just post the analogy.
+Blog: HOLD until methodology, comparison and failure criteria exist.
+Conversation: only respond to an actual verified technical discussion if a substantive and correctly attributed contribution is available.
+Tags: none unless a directly involved contributor is confirmed.
+
 ## Public samples
 Examples above demonstrate the algorithm without exposing unpublished work. Link only to **verified, already published** examples when permission and permanent URLs are available. The installed skill does not ship user-specific drafts and must not invent live post URLs.
