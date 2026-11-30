@@ -1,12 +1,10 @@
-# Agentic Social Media
+# Agentic Social Media for technical content strategy
 
-**A portable editorial skill for people who actually build things.**
-
-Turn original engineering work, a verified research finding, or a useful analogy into credible LinkedIn, X and blog writing. It challenges the idea before drafting, keeps the voice natural, and can confidently recommend **not posting**.
+Plan social media content around original engineering work and verified technology research. Find a topic worth writing about, develop it for LinkedIn, X or a technical blog, or review a draft for evidence and reader value. Each channel gets a separate editorial decision.
 
 **LinkedIn first · X second · Blog third · No forced cross-posting**
 
-[Read the skill](skills/agentic-social-media/SKILL.md) · [Explore examples](examples/README.md) · [Understand the gates](skills/agentic-social-media/references/gates.md) · [Agent Skills specification](https://agentskills.io/specification)
+[Skill guide](https://priyamjain.me/skills/agentic-social-media/) · [skills.sh listing](https://www.skills.sh/priyam-jain-2002/agentic-social-media/agentic-social-media) · [Read the skill](skills/agentic-social-media/SKILL.md) · [Explore examples](examples/README.md) · [Understand the gates](skills/agentic-social-media/references/gates.md) · [Agent Skills specification](https://agentskills.io/specification)
 
 ## Install in one command
 

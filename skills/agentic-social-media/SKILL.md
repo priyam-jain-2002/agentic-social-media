@@ -1,11 +1,13 @@
 ---
 name: agentic-social-media
-description: Evidence-first social media editorial skill for researching broad technology developments, overlooked cross-domain connections and practical applications; turning firsthand work or one analogy into platform-native LinkedIn, X and blog content; enforcing human voice, source accuracy, relevant tags and mentions, image briefs and performance reviews. Use when deciding what is worth posting, drafting, revising or auditing social content.
+description: Plan social media content for a technical audience. Research technology topics, turn firsthand engineering work into evidence-led LinkedIn, X or blog drafts, and audit posts for clarity, sourcing, reader value, tags and voice. Use for topic research, editorial strategy, platform-specific drafts or deciding whether a technical idea is worth publishing.
 license: MIT
 compatibility: Works with Markdown-reading agents. External research and account connectors are optional; human approval required for publishing.
 ---
 
 # Agentic Social Media
+
+[Skill guide and example prompt](https://priyamjain.me/skills/agentic-social-media/).
 
 **One verified idea -> zero to three native platform outcomes.** LinkedIn first, X second, technical blog third.
 
