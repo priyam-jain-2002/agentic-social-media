@@ -1,6 +1,6 @@
 ---
 name: agentic-social-media
-description: Plan social media content for a technical audience. Research technology topics, turn firsthand engineering work into evidence-led LinkedIn, X or blog drafts, and audit posts for clarity, sourcing, reader value, tags and voice. Use for topic research, editorial strategy, platform-specific drafts or deciding whether a technical idea is worth publishing.
+description: Social media strategy, content research and technical personal branding for engineering audiences. Research technology topics, plan editorial content, turn firsthand engineering work into evidence-led LinkedIn posts, X (Twitter) posts or technical blog drafts, and review claims, reader value, tags and natural voice. Use for topic discovery, content strategy, platform-specific writing or deciding whether to publish.
 license: MIT
 compatibility: Works with Markdown-reading agents. External research and account connectors are optional; human approval required for publishing.
 ---
